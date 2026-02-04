@@ -22,5 +22,6 @@ def get_upcoming_birthdays(users):
             result.append({"name":user["name"], 'congratulation_date': birthday.strftime("%Y.%m.%d")})
 
     return result
+ываыавыавы
 
 
