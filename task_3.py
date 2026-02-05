@@ -1,6 +1,7 @@
 import re
+
 # Завдання №3
-def normalize_phone(phone_number):
+def normalize_phone(phone_number: str) -> str:
     """
     Параметр функції phone_number — це рядок з телефонним номером у різноманітних форматах.
     Функція видаляє всі символи, крім цифр та символу '+'.
@@ -11,10 +12,12 @@ def normalize_phone(phone_number):
     :return: нормалізований телефонний номер
     """
     phone_number = str(phone_number)
+
     # Залишаємо лише цифри
     phone_number = re.sub(r"\D", "", phone_number)
 
     if str(phone_number).startswith("38"):
         return "+" + phone_number
+
     return "+38" + phone_number
 
