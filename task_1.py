@@ -1,7 +1,7 @@
 import datetime
-# Завдання 1
 
-def get_days_from_today(date):
+# Завдання 1
+def get_days_from_today(date: str) -> int:
     try:
         # Перетворюємо рядок у datetime
         given_date = datetime.datetime.strptime(date, '%Y-%m-%d').date()
@@ -16,6 +16,4 @@ def get_days_from_today(date):
 
     except ValueError:
         raise ValueError("Неправильний формат вхідних даних.")
-
-print(get_days_from_today('2026-10-01'))
 

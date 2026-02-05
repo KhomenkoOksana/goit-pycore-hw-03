@@ -1,7 +1,7 @@
 import random
-# Завдання 2
 
-def get_numbers_ticket(min, max, quantity):
+# Завдання 2
+def get_numbers_ticket(min: int, max: int, quantity: int) -> list:
     if min < 1 :
         return []
     if max > 1000 :
